@@ -151,7 +151,7 @@ Full-stack приложение с визуальным конструкторо
 - **Email:** wilhelmwilleyit@gmail.com
 - **GitHub:** [@wilhelmwilleyit-cpu](https://github.com/wilhelmwilleyit-cpu)
 - **PyPI:** [finance-kit-ru](https://pypi.org/project/finance-kit-ru/)
-- **Telegram:** @your_username *(замени на свой)*
+- **Telegram:** @misfit_tattoo
 
 ---
 
