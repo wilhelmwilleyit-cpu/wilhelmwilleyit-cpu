@@ -1,16 +1,35 @@
-## Hi there 👋
+# Привет! 👋
 
-<!--
-**wilhelmwilleyit-cpu/wilhelmwilleyit-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я Python-разработчик, специализируюсь на:
+- 🧾 Финансовых библиотеках и автоматизации бухгалтерии
+- 🤖 Telegram-ботах и конструкторах
+- 📄 Генерации документов (PDF, Excel)
+- 🔌 Интеграциях с внешними API
 
-Here are some ideas to get you started:
+## 📦 Мои проекты
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [finance-kit-ru](https://github.com/wilhelmwilleyit-cpu/finance-kit-ru)
+Python-библиотека для финансовых расчётов в РФ/СНГ
+- **3.5k+ скачиваний** на PyPI
+- Поддержка УСН, Патента, НПД, НДФЛ
+- Генерация PDF (счета, акты, договоры)
+- Валидация реквизитов (ИНН, БИК, СНИЛС)
+- Интеграция с ФНС API
+- Экспорт в Excel
+
+### [TG_BOT_CONSTRUCT](https://github.com/wilhelmwilleyit-cpu/TG_BOT_CONSTRUCT)
+Конструктор Telegram-ботов без кода
+
+### [Tattoo_Matchmaking_bot](https://github.com/wilhelmwilleyit-cpu/Tattoo_Matchmaking_bot)
+Бот для подбора тату-мастеров
+
+## 🛠 Стек
+- Python 3.11+
+- FastAPI, Django, Flask
+- ReportLab, openpyxl
+- PostgreSQL, SQLite
+- Docker, Git, CI/CD
+
+## 📬 Контакты
+- Email: wilhelmwilleyit@gmail.com
+- Telegram: @your_username
