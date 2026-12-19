@@ -127,6 +127,35 @@ Full-stack приложение с визуальным конструкторо
 
 ---
 
+### 🎯 [Handy-Decorators](https://github.com/wilhelmwilleyit-cpu/handy-decorators)
+
+> **Production-grade декораторы для Python. Без зависимостей. Sync + async. Thread-safe.**
+
+Типичный Python-проект тащит 5+ мелких библиотек только ради базовых декораторов: `tenacity` для ретраев, `cachetools` для кэша, `loguru` для логов, `func-timeout` для таймаутов, `ratelimit` для лимитов. Разные API, разные версии, непоследовательная поддержка async.
+
+**handy-decorators заменяет их все одной библиотекой.**
+
+```python
+from handy import cache, memoize_on_disk, rate_limit, retry, timeout, timer
+
+@timer
+@retry(times=5, delay=1, backoff=2, jitter=0.1)
+@timeout(seconds=30)
+@cache(ttl=60, maxsize=128)
+async def fetch(url: str) -> bytes:
+    ...
+
+@memoize_on_disk(path="cache.sqlite", ttl=3600)
+def expensive_hash(data: bytes) -> str:
+    ...
+
+@rate_limit(calls=10, period=1.0, burst=20)
+def call_api(endpoint: str) -> dict:
+    ...
+
+---
+---
+
 ## 📊 Достижения
 
 - 🚀 **3.5k+ скачиваний** библиотеки finance-kit-ru на PyPI за первый месяц
