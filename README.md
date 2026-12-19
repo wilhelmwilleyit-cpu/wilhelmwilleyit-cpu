@@ -152,9 +152,9 @@ def expensive_hash(data: bytes) -> str:
 @rate_limit(calls=10, period=1.0, burst=20)
 def call_api(endpoint: str) -> dict:
     ...
+```
+---
 
----
----
 
 ## 📊 Достижения
 
