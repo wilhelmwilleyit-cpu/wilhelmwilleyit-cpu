@@ -179,7 +179,9 @@ def call_api(endpoint: str) -> dict:
 
 - **Email:** wilhelmwilleyit@gmail.com
 - **GitHub:** [@wilhelmwilleyit-cpu](https://github.com/wilhelmwilleyit-cpu)
-- **PyPI:** [finance-kit-ru](https://pypi.org/project/finance-kit-ru/)[handy-decorators-zme](https://pypi.org/project/handy-decorators-zmey/)
+- **PyPI:** 1. [finance-kit-ru](https://pypi.org/project/finance-kit-ru/)
+- 2. [handy-decorators-zmey](https://pypi.org/project/handy-decorators-zmey/)
+- 
 - **Telegram:** @misfit_tattoo
 
 ---
