@@ -172,4 +172,3 @@ async def fetch(url: str) -> bytes:
 **Middle Python Developer / Full-stack Developer**
 
 💰 Ожидаемая зарплата: **от 200 000 ₽ / $2000+**
-```
